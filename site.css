@@ -52,7 +52,8 @@ h1 { font-size: clamp(48px, 5.75vw, 82px); line-height: 1.16; letter-spacing: -.
 .features p, .glasses p { color: var(--muted); }
 .features p { margin-top: 4px; font-size: 15px; }
 .glasses { padding-block: clamp(52px, 7vw, 100px); display: grid; grid-template-columns: .8fr 1.28fr; align-items: center; gap: 7%; scroll-margin-top: 20px; }
-.glasses .platform { font: 21px/1.4 Georgia, serif; color: #506151; }
+.intro .platform { margin-bottom: 10px; }
+.intro .platform, .glasses .platform { font: 21px/1.4 Georgia, serif; color: #506151; }
 .glasses h2 { font-size: clamp(36px, 4vw, 57px); line-height: 1.15; margin: 10px 0 19px; letter-spacing: -.04em; }
 .glasses .status { font-size: 13px; margin-top: 12px; }
 figure video { display: block; width: 100%; height: auto; border-radius: 5px; background: #101a1e; }
