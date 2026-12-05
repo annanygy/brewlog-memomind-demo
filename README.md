@@ -13,3 +13,5 @@
 手机插件负责选择配方和计时，模拟镜片显示当前阶段与目标克重。单击眼镜可切换阶段。当前原型已通过官方 Browser Studio 模拟器验证，真机体验待开发者白名单开通后验证。
 
 [打开官网眼镜演示区](https://annanygy.github.io/brewlog-memomind-demo/#memomind) · [下载模拟器实录](https://annanygy.github.io/brewlog-memomind-demo/demo.mp4)
+
+[体验无秤手冲与历史参数提示](https://annanygy.github.io/brewlog-memomind-demo/pour-over/) · 浏览器交互概念演示，内置两支豆子的示例记录。

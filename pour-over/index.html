@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>萃记 · 跟着上一杯手冲</title>
+  <meta name="description" content="选一支咖啡豆，调出上次的研磨度、水温和分段时间，在模拟眼镜视野里完成一次手冲。开发者内测交互演示，可直接在浏览器体验。">
+  <link rel="icon" href="../media/brew-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../site.css"><link rel="stylesheet" href="demo.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<header class="mast"><div class="wrap nav"><a class="brand" href="../"><img src="../media/brew-mark.svg" width="35" height="35" alt=""><b>萃记</b><span lang="en">BrewLog</span></a><a class="home" href="../#memomind">返回眼镜演示区</a></div></header>
+<main class="wrap demo">
+  <div class="introduction"><div><p class="edition">MemoMind One · 网页概念演示</p><h1>跟着上一杯手冲</h1>
+  <p class="brief">选豆调出上次配方，开始后点按模拟镜腿，逐段体验提示。可连续点按快速看完整个流程。</p></div>
+  <label class="picker" for="bean">本次咖啡豆<select id="bean"><option value="ethiopia">埃塞俄比亚 · 水洗</option><option value="colombia">哥伦比亚 · 日晒</option></select></label></div>
+  <noscript>请启用 JavaScript 体验手冲计时和阶段切换。</noscript>
+  <div class="bench">
+    <section aria-label="镜片预览和操作">
+      <div class="visor">
+        <div class="visor-head"><span id="visor-profile">萃记 / V60</span><span id="progress">冲煮准备</span></div>
+        <div class="screen" aria-label="绿色单色镜片内容">
+          <p id="hud-label"></p><strong id="hud-value"></strong><p id="hud-recipe"></p>
+          <div class="cue"><span id="cue-title"></span><span id="cue-detail"></span></div>
+        </div>
+        <div class="visor-foot"><span id="phase-clock"></span><span id="total"></span></div>
+      </div>
+      <div class="control"><button id="advance" type="button">开始手冲</button><p id="interaction">模拟镜腿单击</p></div>
+      <p class="caption">镜片为浏览器模拟。无秤时可按动作和时间提示跟冲；显示的克重是配方目标，页面不测量实际水量。</p>
+      <p id="notice" role="status"></p>
+    </section>
+    <aside class="record" aria-labelledby="record-title"><div class="record-head"><h2 id="record-title">上一杯手记</h2><span id="origin"></span></div>
+      <p id="bean-name"></p><dl id="parameters"></dl>
+      <div class="list-head"><h3>分段参照</h3><span>上次完成时刻</span></div>
+      <ol id="timeline"></ol>
+    </aside>
+  </div>
+</main>
+</body></html>
