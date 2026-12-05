@@ -10,8 +10,8 @@
 
 ## MemoMind One 眼镜演示
 
-手机插件负责选择配方和计时，模拟镜片显示当前阶段与目标克重。单击眼镜可切换阶段。当前原型已通过官方 Browser Studio 模拟器验证，真机体验待开发者白名单开通后验证。
+插件 0.2.0 可选豆调出上一杯的研磨度、水温和分段时间。单击镜腿推进五个手冲阶段，保存后再次选用该豆即可对照本杯。首杯参照为示例，记录保存在插件中。当前原型已通过官方 Browser Studio 模拟器验证，真机体验待开发者白名单开通后验证。
 
-[打开官网眼镜演示区](https://annanygy.github.io/brewlog-memomind-demo/#memomind) · [下载模拟器实录](https://annanygy.github.io/brewlog-memomind-demo/demo.mp4)
+[打开官网眼镜演示区](https://annanygy.github.io/brewlog-memomind-demo/#memomind) · [下载模拟器实录](https://annanygy.github.io/brewlog-memomind-demo/media/memomind-pour-v02.mp4)
 
 [体验无秤手冲与历史参数提示](https://annanygy.github.io/brewlog-memomind-demo/pour-over/) · 浏览器交互概念演示，内置两支豆子的示例记录。
