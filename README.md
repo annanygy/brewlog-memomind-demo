@@ -2,7 +2,7 @@
 
 萃记是一款记录手冲与意式萃取的咖啡手账。管理咖啡豆、记录冲煮时间与参数，用风味轮和历史记录回看每一杯。
 
-**[访问萃记官网](https://annanygy.github.io/brewlog-memomind-demo/)** · [观看手机版宣传片](https://annanygy.github.io/brewlog-memomind-demo/media/brewlog-android.mp4)
+**[访问萃记官网](https://annanygy.github.io/brewlog-memomind-demo/)** · [观看手机版使用指南](https://annanygy.github.io/brewlog-memomind-demo/media/brewlog-guide.mp4)
 
 ## Android 手机版
 
